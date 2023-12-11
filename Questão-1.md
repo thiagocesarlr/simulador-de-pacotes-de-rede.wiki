@@ -1,3 +1,5 @@
+## Enunciado - Questão 1
+
 <p align="justify">Na Empresa EHNOS, o proprietário quer que todos os computadores da empresa estejam
 conectados em rede com internet. Diante de problema, contratou você que é o responsável
 por tecnologia para organizar e montar toda a rede!
@@ -5,11 +7,6 @@ O proprietário disse em uma conversa com você que são 25 computadores. E ele 
 você o que é preciso para que ele possa montar toda a rede e também confirmou que quer
 todo o desenho (layout) de como vai ficar toda a estrutura e ele também quer uma rede
 rápida para transferir muitos arquivos.
-Notas importantes que devem ser tomadas:
-Quais os equipamentos necessários?
-Qual o tipo de cabo que deve ser usado para este tipo de rede?
-Qual sistema operacional as máquinas utilizarão?
-Qual a configuração de rede que cada máquina deve possuir?
 
 Tome nota:
 
@@ -25,15 +22,15 @@ d) Entre em modo simulação, realize os testes de Ping entre todos os computado
 
 ## Configuração
 
-<p align="justify">Realizei a configuração de rede do prédio com o seguinte layout: As redes 1 e 2 de classe A e B, respectivamente, usarão 1 switch que se conecta a 1 hub, que por sua vez se conecta a 4 computadores, e a outros 6 computadores diretamente. A rede de classe C usará um switch para ligar-se a 5 computadores. Por fim, um roteador central liga essas três redes por meio da utilização do endereço 10.0.0.1 e máscara 255.0.0.0, para a interface que se conecta a rede classe A, do endereço 172.16.0.1 e máscara 255.255.0.0, para a interface que se conecta a classe B, e o endereço 192.168.0.1 e máscara 255.255.255.0, para interface que se conecta a classe C.</p>
+<p align="justify">Na Rede 1 serão utilizados 10 computadores endereço LAN Classe A, sendo que 5 serão ligados diretamente a um Switch e os outros restantes serão conectados a um HUB que estará ligado ao mesmo Switch.
+Na Rede 2 também serão utilizados 10 computadores só que endereço LAN Classe B, sendo que 5 serão ligados diretamente a um Switch e os 5 restantes serão conectados a um HUB que estará ligado ao mesmo Switch.
+Na Rede 3 serão utilizados 5 computadores endereço LAN Classe C, todos serão conectados a um Switch.
 
-![Screenshot_20231209_160206](https://github.com/italovin/redes-packet/assets/141502370/9492360b-7402-404f-b6dc-a1063d28558f)
+![LayoutPredio1](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/c6c46eab-4b74-4aca-a862-0259013cf827)
 
-E essa é uma imagem de um ping entre dois computadores da rede classe A:
+</p>
 
-![Screenshot_20231205_202851](https://github.com/italovin/redes-packet/assets/141502370/d1da4ae5-463d-4621-aa2f-8545cf7a3b1d)
-
-## Testes de Ping
+## Ping
 
 Esses são os testes de ping realizados dentro das redes e entre as redes. Dentro das redes o teste foi feito entre todos os computadores, já entre redes foi feito com um computador. 
 
@@ -453,6 +450,8 @@ Ping statistics for 172.16.0.2:
 Approximate round trip times in milli-seconds:
     Minimum = 0ms, Maximum = 0ms, Average = 0ms
 
-## Simulação
+## Modo Simulação
 
-É realizada também uma simulação de tráfego de pacotes nas redes, que é feito no próprio Packet Tracer com a ferramenta de simulação.
+Simulação feita no próprio Packet Tracer com a ferramenta ou modo de simulação.
+
+[SimPredio1.webm](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/356a4591-35af-4a76-a650-0f44dc55ba1e)
