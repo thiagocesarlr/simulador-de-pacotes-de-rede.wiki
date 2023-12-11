@@ -44,3 +44,6 @@ E na segunda rede:
 
 ![Wifi2](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/eaa765ad-b0e0-42af-95ae-31578549966b)
 
+Por fim, temos o seguinte layout:
+
+![LayoutPredio2](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/6f87fb03-20a6-4ed7-a294-fb2fc4ac49a6)
