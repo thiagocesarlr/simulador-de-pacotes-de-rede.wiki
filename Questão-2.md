@@ -19,3 +19,28 @@ c) Dos 20 computadores, 15 com IP Classe A, e 5 com WiFi classe B.
 d) Realizar os testes de Ping entre todos os novos computadores e descrever os resultados (Resposta ou Tempo Esgotado).
 
 e) Entre em modo simulação, realize os testes de Ping entre todos os novos computadores e descrever os resultados.</p>
+
+## Layout da rede
+
+Primeiramente temos que definir o IP e o Default Gateway do Server.
+
+IP: 10.10.0.50
+
+Default Gateway: 10.10.0.10
+
+DNS: 1.1.1.1
+
+![dhcp2](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/fe621156-dbae-4ef3-af67-c7dafe685c52)
+
+Após selecionar o campo "Services" e ir na parte "DHCP"
+
+![dhcp3](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/030fa0d0-5039-4505-884f-ed2a4eb984d3)
+
+Para as configurações Wifi, em relação as duas redes:
+
+![Wifi1](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/dd2400d9-da40-455a-8496-120686d992b8)
+
+E na segunda rede:
+
+![Wifi2](https://github.com/thiagocesarlr/simulador-de-pacotes-de-rede/assets/153532738/eaa765ad-b0e0-42af-95ae-31578549966b)
+
