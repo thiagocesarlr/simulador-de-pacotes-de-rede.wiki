@@ -20,7 +20,7 @@ c) Realizar os testes de Ping entre todos os computadores e descrever os resulta
 
 d) Entre em modo simulação, realize os testes de Ping entre todos os computadores e descrever os resultados.</p>
 
-## Configuração
+## Layout da rede
 
 <p align="justify">Na Rede 1 serão utilizados 10 computadores endereço LAN Classe A, sendo que 5 serão ligados diretamente a um Switch e os outros restantes serão conectados a um HUB que estará ligado ao mesmo Switch.
 Na Rede 2 também serão utilizados 10 computadores só que endereço LAN Classe B, sendo que 5 serão ligados diretamente a um Switch e os 5 restantes serão conectados a um HUB que estará ligado ao mesmo Switch.
